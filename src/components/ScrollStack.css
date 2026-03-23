@@ -1,0 +1,19 @@
+.scroll-stack-scroller {
+  width: 100%;
+  position: relative;
+}
+
+.scroll-stack-inner {
+  width: 100%;
+}
+
+.scroll-stack-card {
+  width: 100%;
+  position: relative;
+}
+
+.scroll-stack-end {
+  height: 50vh;
+  pointer-events: none;
+  user-select: none;
+}
